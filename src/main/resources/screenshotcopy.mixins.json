@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "xpncvr.screenshot.copy.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+        "NativeImageMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

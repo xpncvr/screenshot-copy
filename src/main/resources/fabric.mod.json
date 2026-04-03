@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "screenshotcopy",
+	"version": "${version}",
+	"name": "Screenshot Copy",
+	"description": "Copy screenshots to clipboard automatically after taking them",
+	"authors": [
+		"xpncvr"
+	],
+	"contact": {
+		"homepage": "https://github.com/xpncvr/screenshot-copy",
+		"sources": "https://github.com/xpncvr/screenshot-copy"
+	},
+	"license": "GPL-3.0",
+	"icon": "assets/screenshotcopy/icon.png",
+	"mixins": [
+		"screenshotcopy.mixins.json"
+	],
+	"depends": {
+		"minecraft": "~26.1",
+		"java": ">=25"
+	},
+    "entrypoints": {
+      "main": [
+        "xpncvr.screenshot.copy.Main"
+      ]
+    }
+}
