@@ -1,5 +1,6 @@
-# Screenshot Copy
+## Screenshot Copy
 
-Minecraft mod to copy screenshots to clipboard automatically after taking them. (Supports x11, windows and MacOS)
+This mod copies screenshots to clipboard automatically after taking them.
 
-No external dependencies
+- supports x11/wayland, windows and MacOS.
+- No external dependencies (47kb jar)
