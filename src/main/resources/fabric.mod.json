@@ -17,7 +17,7 @@
 		"screenshotcopy.mixins.json"
 	],
 	"depends": {
-		"minecraft": "~26.1",
+		"minecraft": "~26.3",
 		"java": ">=25"
 	},
     "entrypoints": {
